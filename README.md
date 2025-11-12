@@ -1,16 +1,17 @@
 ## Hi there 👋
+I'm Noah Huang (黄洪舟)
+---
 
-<!--
-**hhuang3/hhuang3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+**Econometrics & Machine Learning** graduate from the University of Wisconsin–Madison  
 
-Here are some ideas to get you started:
+During my master's and professional experience, I've worked on:
+-  Econometric modeling and causal inference (2SLS, DiD, panel data)
+-  Machine learning models
+-  AI applications in **education and personalized tutoring**
+-  A/B testing and data analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+The content I upload to GitHub includes my master’s thesis, Kaggle competition projects,
+and AI experiments that I’m currently working on for fun.
+I mainly use GitHub as a way to organize and showcase my work in one place.
